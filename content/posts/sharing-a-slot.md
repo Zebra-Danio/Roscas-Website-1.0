@@ -54,7 +54,7 @@ The moment to settle a shared or double seat is before the first contribution, n
 
 Roscas is a free app for running the circle you already have — and a circle with a shared seat or a double seat is still that circle.
 
-The app keeps the seats exactly as your circle defines them: one name of record per seat, one contribution per round, one turn in the rotation. A member holding two places appears twice in the order, with two contributions to show and two turns to wait for. A shared seat is recorded under the name your circle chose; who shares it is written where you keep the rest of your formation decisions. Everyone can see whose turn is next and which seats have paid — in a circle with a doubled name in it, the question that otherwise gets asked twice.
+The app keeps the seats exactly as your circle defines them: one name of record per seat, one contribution per round, one turn in the rotation. A shared seat is recorded under the name your circle chose; who shares it is written where you keep the rest of your formation decisions. A double hand is the one shape the app does not fold into a single circle: each member holds one seat, so an organiser whose circle has a member on two hands runs it as a second circle alongside the first — same people, same amount, its own order — and sees both side by side on the home screen. Everyone can still see whose turn is next and which seats have paid.
 
 ![Every seat with its name of record, and what each has contributed](/images/app/03_members.png)
 
@@ -68,6 +68,6 @@ Three things are worth saying plainly.
 
 **Roscas is free, permanently — for the organiser as well as the members.** No fee per circle, no per-seat charge, no paid tier waiting for anyone who runs more than one circle.
 
-Roscas is in beta on Android, and we are inviting organisers to bring the circle they already run — shared seats, double hands and all, exactly as they stand.
+Roscas is in beta on Android, and we are inviting organisers to bring the circle they already run — shared seats and all, exactly as they stand.
 
 **Keep your circle. Lose the spreadsheet.** [Get started at roscas.io/your-circle](https://roscas.io/your-circle)
